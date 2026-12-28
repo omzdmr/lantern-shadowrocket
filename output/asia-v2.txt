@@ -94,7 +94,6 @@ hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@jp06.459292.xyz:8443?insecure=1
 hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@sg01.459292.xyz:8443/?insecure=1&sni=localhost#%E5%89%A9%E4%BD%99%E6%B5%81%E9%87%8F%EF%BC%9A0
 hysteria2://2c366360-0333-4738-9423-6d5b378e3594@45.196.221.231:50568?insecure=1&sni=iosapps.itunes.apple.com#HK%20HY2-38%20%7C%20free-nodes
 hysteria2://4a25ab9e-66e3-435a-97a4-276b5c3a1947@hk.xn--9kqw1xbnu.shop:443?insecure=1#⚡
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@160.187.100.109:443?sni=127.0.0.1&path=%2f&allow_insecure=1#%5BOpenRay%5D%20%F0%9F%87%B9%F0%9F%87%BCTW-1
 hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@vpn-tw-002.fastervpn.world:443?sni=off&insecure=1#hysteria2-1854030136
 hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@tw5.459921.xyz:30001/?insecure=1&sni=localhost#hy2%E5%8F%B0%E6%B9%BE03
 hysteria2://e2f5ef3d-acf7-40ab-95d4-9ecf1c7f84c3@network-sg-01.ppldata.xyz:30000?sni=network-lite.oss-cn-hongkong.aliyuncs.com&insecure=0#SG
@@ -298,3 +297,4 @@ vless://eddee2c9-fdf9-4b55-b8ac-3481a680b060@52.194.245.53:33486?encryption=none
 vless://5a81db08-7af3-49a4-b089-b7a5b2c24c38@sg002.421421.xyz:20230?type=grpc&encryption=none&host=&path=&headerType=none&quicSecurity=none&serviceName=tj&security=reality&fp=firefox&insecure=0&sni=aws.amazon.com&pbk=1cs7mxEcoVKwcYepAnKgqHAFhRxPv6aO3tv7lNhwLDQ&sid=46bf6ea0#%E6%96%B0%E5%8A%A0%E5%9D%A102%7C%E6%B5%81%E5%AA%92%E4%BD%93
 vless://a7fa9392-a698-4cd1-a4ef-5d75dbcc6e2a@api-jpru.zxcnub.xyz:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=api-jpru.zxcnub.xyz&fp=firefox&pbk=3P6vQeYYCnYbt23LKCXHAEJUtwPoA6QNkfYkmqRWuxA&sid=8d96fb8f894f41c9#%5B%F0%9F%87%AF%F0%9F%87%B5%20JP%5D%20VLESS-Reality%20%7C%20src%3Asub-82e23da177
 vless://27bf0617-9625-4977-a987-eb08e35c8bd6@46.203.124.170:44174?type=tcp&security=reality&sni=yahoo.com&fp=chrome&flow=xtls-rprx-vision&pbk=zAZ7rKqhhCWOKTOMlyEvjFtkkuR1PsLbSU1Xp7QGlQ8&sid=f64ef7b3#HK
+vless://1921f41b-3860-4a73-93c1-2d89e7b44b0b@82.24.145.75:443?type=grpc&security=reality&fp=firefox&pbk=i0A81XRStMnrZuE2frvHBdcH8r8fDlOdQdWnr8qNAHQ&sid=fc8e5fe34703dbb7&sni=a5f590g.nl15.fenwould.pics&mode=gun&serviceName=929bd1552ca3#%5BOpenRay%5D%20%F0%9F%87%AD%F0%9F%87%B0HK-76
