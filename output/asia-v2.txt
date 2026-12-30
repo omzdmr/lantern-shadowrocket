@@ -129,7 +129,6 @@ hysteria2://3f9b3419-29d5-4fbf-a96c-62c001705a04@saibo-hk.sanguayun.com:11864?mp
 hysteria2://19f72087-4591-4d72-930b-2697078ec2be@hk2.xiaoliyu.cyou:4433#%5B%F0%9F%87%AD%F0%9F%87%B0%20HK%5D%20Hysteria2%20%7C%20src%3Amorpheus-hysteria2
 hysteria2://4c3dbf8d-1429-4077-ac4c-5e42d13bdbb4@weilai-hk.sanguayun.com:13090?mport=13001-13999&insecure=0#%F0%9F%87%AD%F0%9F%87%B0%20%E9%A6%99%E6%B8%AF3
 hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@sg09.459292.xyz:30003/?insecure=1&sni=localhost#%E6%96%B0%E5%8A%A0%E5%9D%A109aws
-hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@sg21.459921.xyz:8080/?insecure=1&sni=sg21.459921.xyz#%E6%96%B0%E5%8A%A0%E5%9D%A113aws
 hysteria2://079659e3-e364-4122-95b8-b6e880b095db@saibo-jp.sanguayun.com:11429?mport=11001-11999&insecure=0#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC2
 hysteria2://8d9ddfb4-7583-45b3-acf1-5343db385a38@27add0b5.459921.xyz:8443/?insecure=1&sni=localhost#%E6%97%A5%E6%9C%AC07aws
 hysteria2://4c3dbf8d-1429-4077-ac4c-5e42d13bdbb4@weilai-hk.sanguayun.com:13831?mport=13001-13999&insecure=0#%F0%9F%87%AD%F0%9F%87%B0%20%E9%A6%99%E6%B8%AF2
@@ -298,3 +297,4 @@ vless://fe113f0b-43fa-4662-9403-9f91b53fed1f@54.249.200.131:18921?encryption=non
 vless://34222749-f6ff-457e-887b-ff11f3cec0a2@jp3.wequ.host:5443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=vpl_r79qfuK4jVsRuryqiz0QzeEbCJAo2gj5HlWjYUw&sid=5bbe49e8&sni=jp3.wequ.host&spx=%2F#%5B%F0%9F%87%AF%F0%9F%87%B5%20JP%5D%20VLESS-Reality%20%7C%20src%3Asub-1236bdffcd
 vless://5dc56757-458e-4df2-9e71-2a14ce47e8af@jp-ak.astralweb.tech:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=jp-ak.astralweb.tech&fp=chrome&pbk=Z2c9dK70_0OWBEZGgeaXJyt9dup9h2-hZlCCvIGLg1Q&sid=496ee75c2f91f51d&type=tcp&headerType=none#🇯🇵139741
 vless://0f2e03ab-1916-4386-9dcf-2499512a929e@[::ffff:39b5:1d41]:20007?security=reality&encryption=none&pbk=Wt9cTNEcGKp6Qy2n050o5U3sDCEK1C-iuzQFYSzXknU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.timeto.com&sid=4a3749e4#[718][JP][0][VLESS][None][V2rayngninja][2024-02-24][2026-12-28
+vless://CB9C296F-A571-4B73-961E-142D832F35D0@jp1-r.link-t7.com:10031?security=reality&type=grpc&mode=gun&serviceName=update&packetEncoding=none&sni=s0.awsstatic.com&fp=chrome&sid=686c0ef0&pbk=wOu-BMrXvk9KX23JZrlpUlF4SMjDcejm0vNECdhy5xE#%F0%9F%87%AF%F
